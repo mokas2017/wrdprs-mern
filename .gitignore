@@ -1,0 +1,8 @@
+# Ignorer le dossier des uploads
+wp-content/uploads/
+
+# Ignorer le fichier de configuration
+wp-config.php
+
+# Ignorer tous les fichiers de log
+*.log
